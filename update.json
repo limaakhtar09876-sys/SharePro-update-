@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/তোমার-username/তোমার-repo/releases/download/v1.1.0/app-release.apk",
+  "sha256": "এখানে_apk_এর_sha256_hash_বসাবে",
+  "changelog": "নতুন আপডেটের বিষয়গুলো এখানে লেখো।"
+}
