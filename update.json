@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/তোমার-username/তোমার-repo/releases/download/v1.1.0/app-release.apk",
-  "sha256": "এখানে_apk_এর_sha256_hash_বসাবে",
-  "changelog": "নতুন আপডেটের বিষয়গুলো এখানে লেখো।"
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/limaakhtar09876-sys/SharePro-update-/releases/download/v1.1.3/SharePro.apk",
+  "sha256": "",
+  "changelog": "• ফাইলের শেষে \"No data\" ভুল বার্তা বদলে \"রিসিভার সেভ করছে\"\n• বড় বাফার — স্পিডের হঠাৎ পতন কম\n• কানেকশন আরও স্থির"
 }
